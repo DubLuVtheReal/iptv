@@ -585,40 +585,80 @@ https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
 https://live.unutv.md/hls/unutv/index.m3u8
 #EXTINF:-1 tvg-id="VoceaBasarabieiTV.md@SD" tvg-logo="https://i.imgur.com/irP8QLs.png" group-title="General",Vocea Basarabiei TV [MD]
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
-#EXTINF:-1 tvg-id="BBCOne.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="UK",BBC One [UK]
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="World",BBC One [UK]
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Euronews.eu" group-title="News",Euronews English [EU]
+#EXTINF:-1 tvg-name="BBC News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png" tvg-id="BBCNews.uk" group-title="World",BBC News [UK]
+http://92.114.85.81:8000/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="Euronews.eu" group-title="World",Euronews English [EU]
 https://euronews-euronews-world-1-eu.rakuten.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DW.de" group-title="News",DW English [DE]
+#EXTINF:-1 tvg-id="DW.de" group-title="World",DW English [DE]
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24 English [FR]
+#EXTINF:-1 tvg-id="France24.fr" group-title="World",France 24 English [FR]
 https://stream.france24.com/hls/live/2037279/F24_EN_HI_HLS/master.m3u8
 
-#EXTINF:-1 tvg-id="Bloomberg.us" group-title="Business",Bloomberg Originals [US]
+#EXTINF:-1 tvg-id="Bloomberg.us" group-title="World",Bloomberg Originals [US]
 https://bloomberg-bloomberg-1-eu.rakuten.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NASA.us" group-title="Science",NASA TV Public [US]
+#EXTINF:-1 tvg-id="NASA.us" group-title="World",NASA TV Public [US]
 https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
 
-#EXTINF:-1 tvg-id="NASA2.us" group-title="Science",NASA TV Media [US]
+#EXTINF:-1 tvg-id="NASA2.us" group-title="World",NASA TV Media [US]
 https://ntv2.akamaized.net/hls/live/2014076/NASA-NTV2-HLS/master.m3u8
 
-#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Sports & Lifestyle",Red Bull TV [AT]
+#EXTINF:-1 tvg-id="RedBullTV.at" group-title="World",Red Bull TV [AT]
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 tvg-id="FIFAPlus.ch" group-title="Sports",FIFA+ English [CH]
+#EXTINF:-1 tvg-id="FIFAPlus.ch" group-title="World",FIFA+ English [CH]
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c6363db168757c/Umbrella-fifa-plus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MotorsportTV.fr" group-title="Sports",Motorsport.tv English [FR]
+#EXTINF:-1 tvg-id="MotorsportTV.fr" group-title="World",Motorsport.tv English [FR]
 https://d35j504z0x2ezs.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f6d2b2d/MotorsportTV/master.m3u8
 
-#EXTINF:-1 tvg-id="SkyNews.uk" group-title="News EN",Sky News [UK]
+#EXTINF:-1 tvg-id="SkyNews.uk" group-title="World",Sky News [UK]
 https://linear901-gb-hls1.sharp-stream.com/ss/stream1/stream1/master.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" group-title="News EN",Al Jazeera English [QA]
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" group-title="World",Al Jazeera English [QA]
 https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 
-#EXTINF:-1 tvg-id="CNBC.us" group-title="Business EN",CNBC International [US]
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://i.imgur.com/fMsJYzl.png" tvg-id="CGTN.cn" group-title="World",China Global TN [CH]
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+
+#EXTINF:-1 tvg-id="CNBC.us" group-title="World",CNBC International [US]
 https://cnbc-cnbc-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Africanews" tvg-logo="https://i.imgur.com/xocvePC.png" tvg-id="Africanews.cg" group-title="World",Africanews [CG]
+https://ythls.armelin.one/channel/UC1_E8NeF5QHY2dtdLRBCCLA.m3u8
+
+#EXTINF:-1 tvg-name="Reuters" tvg-logo="https://i.imgur.com/6eQ2nCJ.png" tvg-id="ReutersTV.us" group-title="World",Reuters [US]
+https://i.mjh.nz/SamsungTVPlus/GBBA33000219V.m3u8
+
+#EXTINF:-1 tvg-name="The Guardian" tvg-logo="https://i.imgur.com/o9AYq9V.png" tvg-id="TheGuardian.uk" group-title="World",The Guardian [UK]
+https://i.mjh.nz/SamsungTVPlus/GBAJ2400003DD.m3u8
+
+#EXTINF:-1 tvg-name="CBS News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-us.png" tvg-id="CBSNews.us" group-title="World",CBS News [US]
+https://i.mjh.nz/SamsungTVPlus/USBA370000104.m3u8
+
+#EXTINF:-1 tvg-name="ABC News Live" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/abc-news-live-hz-us.png" tvg-id="ABCNewsLive.us" group-title="World",ABC News Live [US]
+https://i.mjh.nz/SamsungTVPlus/USBC39000171G.m3u8
+
+#EXTINF:-1 tvg-name="India Today" tvg-logo="https://i.imgur.com/koFYddE.png" tvg-id="IndiaToday.in" group-title="World",India Today [IN]
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/512px-TRT_World.svg.png" tvg-id="TRTWorld.tr" group-title="World",TRT World [TR]
+https://ythls.armelin.one/channel/UC7fWeaHhqgM4Ry-RMpM2YYw.m3u8
+
+#EXTINF:-1 tvg-name="Metro Globe Network" tvg-logo="https://i.imgur.com/aiiinzg.png" tvg-id="MetroGlobeNetwork.id" group-title="World",Metro Globe Network [ID]
+https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="USA Today" tvg-logo="https://i.imgur.com/37K0AZX.png" tvg-id="USATODAY.us" group-title="World",USA Today [US]
+https://lnc-usa-today.tubi.video/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Cheddar News" tvg-logo="https://i.imgur.com/tuP9GW8.png" tvg-id="CheddarNews.us" group-title="World",Cheddar News [US]
+https://cheddar-cheddar-3.roku.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Bloomberg TV+" tvg-logo="https://i.imgur.com/xGlToly.png" tvg-id="BloombergTVPlus.us" group-title="World",Bloomberg TV+ [US]
+https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+
