@@ -1,4 +1,5 @@
-#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/ro.xml,https://iptv-org.github.io/epg/guides/md.xml"
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ro.xml,https://iptv-org.github.io/epg/guides/md.xml,https://iptv-org.github.io/epg/guides/en.xml" x-tvg-url="https://iptv-org.github.io/epg/guides/ro.xml,https://iptv-org.github.io/epg/guides/md.xml,https://iptv-org.github.io/epg/guides/en.xml"
+
 #EXTINF:-1 tvg-id="A7TV.ro@SD" tvg-logo="https://i.imgur.com/RmFg8BN.png" group-title="General",A7TV (1080p)
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-id="Acasa.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Acasa_2022_flat.png/960px-Acasa_2022_flat.png" group-title="Entertainment",Acasa (576p)
@@ -586,3 +587,38 @@ https://live.unutv.md/hls/unutv/index.m3u8
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="UK",BBC One [UK]
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Euronews.eu" group-title="News",Euronews English [EU]
+https://euronews-euronews-world-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DW.de" group-title="News",DW English [DE]
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-id="France24.fr" group-title="News",France 24 English [FR]
+https://stream.france24.com/hls/live/2037279/F24_EN_HI_HLS/master.m3u8
+
+#EXTINF:-1 tvg-id="Bloomberg.us" group-title="Business",Bloomberg Originals [US]
+https://bloomberg-bloomberg-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NASA.us" group-title="Science",NASA TV Public [US]
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+
+#EXTINF:-1 tvg-id="NASA2.us" group-title="Science",NASA TV Media [US]
+https://ntv2.akamaized.net/hls/live/2014076/NASA-NTV2-HLS/master.m3u8
+
+#EXTINF:-1 tvg-id="RedBullTV.at" group-title="Sports & Lifestyle",Red Bull TV [AT]
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.ch" group-title="Sports",FIFA+ English [CH]
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c6363db168757c/Umbrella-fifa-plus/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MotorsportTV.fr" group-title="Sports",Motorsport.tv English [FR]
+https://d35j504z0x2ezs.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f6d2b2d/MotorsportTV/master.m3u8
+
+#EXTINF:-1 tvg-id="SkyNews.uk" group-title="News EN",Sky News [UK]
+https://linear901-gb-hls1.sharp-stream.com/ss/stream1/stream1/master.m3u8
+
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" group-title="News EN",Al Jazeera English [QA]
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+#EXTINF:-1 tvg-id="CNBC.us" group-title="Business EN",CNBC International [US]
+https://cnbc-cnbc-1-eu.rakuten.wurl.tv/playlist.m3u8
