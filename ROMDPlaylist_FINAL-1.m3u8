@@ -676,6 +676,6 @@ https://live1.cdn.jurnaltv.md/JurnalTV_HD/index.m3u8?token=54e364df45bce61364667
 #EXTBACKUP:https://live1.cdn.jurnaltv.md/JurnalTV_HD/index.m3u8?token=54e364df45bce61364667b33e4ee195efb3e8263
 #EXTBACKUP:https://live1.cdn.jurnaltv.md/JurnalTV_HD/tracks-v1a1/mono.ts.m3u8?token=54e364df45bce61364667b33e4ee195efb3e8263
 #EXTBACKUP:https://live1.cdn.jurnaltv.md/JurnalTV_HD/tracks-v2a1/mono.ts.m3u8?token=54e364df45bce61364667b33e4ee195efb3e8263
-https://live.cdn.jurnaltv.md/JurnalTV_HD/index.m3u8?token=54e364df45bce61364667b33e4ee195efb3e8263
+https://example.invalid/test.m3u8
 
 #EXT-X-ENDLIST
