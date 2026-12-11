@@ -669,4 +669,31 @@ https://raw.githubusercontent.com/DubLuVtheReal/iptv/refs/heads/main/JurnalTV.m3
 #KODIPROP:inputstream.adaptive.license_key=https://daidrm.rcs-rds.ro/daidrm/sdigisport
 https://dai.google.com/linear/dash/pa/event/D_3b0ibeS8aDKivi7mEYPQ/stream/fcd5f1f2-29ce-44ad-87de-11173398adea:GRQ/manifest.mpd
 
+#EXTINF:-1 tvg-id="DigiSport1.ro" tvg-name="Digi Sport 1" group-title="Sports",Digi Sport 1 - TEST
+https://dokagents.site/live/digisport1/mono.m3u8
+
+#EXTINF:-1 tvg-id="DigiSport2.ro" tvg-name="Digi Sport 2" group-title="Sports",Digi Sport 2 - TEST
+https://dokagents.site/live/digisport2/mono.m3u8
+
+#EXTINF:-1 tvg-id="DigiSport3.ro" tvg-name="Digi Sport 3" group-title="Sports",Digi Sport 3 - TEST
+https://dokagents.site/live/digisport3/mono.m3u8
+
+#EXTINF:-1 tvg-id="DigiSport4.ro" tvg-name="Digi Sport 4" group-title="Sports",Digi Sport 4 - TEST
+https://dokagents.site/live/digisport4/mono.m3u8
+
+#EXTINF:-1 tvg-id="PrimaSport1.ro" tvg-name="Prima Sport 1" group-title="Sports",Prima Sport 1 - TEST
+https://dokagents.site/live/pr1/mono.m3u8
+
+#EXTINF:-1 tvg-id="PrimaSport2.ro" tvg-name="Prima Sport 2" group-title="Sports",Prima Sport 2 - TEST
+https://dokagents.site/live/pr2/mono.m3u8
+
+#EXTINF:-1 tvg-id="PrimaSport3.ro" tvg-name="Prima Sport 3" group-title="Sports",Prima Sport 3 - TEST
+https://dokagents.site/live/pr3/mono.m3u8
+
+#EXTINF:-1 tvg-id="PrimaSport4.ro" tvg-name="Prima Sport 4" group-title="Sports",Prima Sport 4 - TEST
+https://dokagents.site/live/pr4/mono.m3u8
+
+#EXTINF:-1 tvg-id="PrimaSport5.ro" tvg-name="Prima Sport 5" group-title="Sports",Prima Sport 5 - TEST
+https://dokagents.site/live/pr5/mono.m3u8
+
 #EXT-X-ENDLIST
